@@ -1,133 +1,133 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="http://localhost:3000/sitemap_style.xsl" ?>
+<?xml-stylesheet type="text/xsl" href="http://pre.render/sitemap_style.xsl" ?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>http://localhost:3000</loc>
+    <loc>http://pre.render</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/contributing</loc>
+    <loc>http://pre.render/contributing</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/contributors</loc>
+    <loc>http://pre.render/contributors</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/readme</loc>
+    <loc>http://pre.render/lectures/readme</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/introduction/introduction</loc>
+    <loc>http://pre.render/lectures/introduction/introduction</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/introduction/exercises/login</loc>
+    <loc>http://pre.render/lectures/introduction/exercises/login</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/intro-platform/intro-platform</loc>
+    <loc>http://pre.render/lectures/intro-platform/intro-platform</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/data-cube/data-cube</loc>
+    <loc>http://pre.render/lectures/data-cube/data-cube</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/openscience/openscienceandfair</loc>
+    <loc>http://pre.render/lectures/openscience/openscienceandfair</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/openscience/openscienceineo</loc>
+    <loc>http://pre.render/lectures/openscience/openscienceineo</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/openscience/opendataopensource</loc>
+    <loc>http://pre.render/lectures/openscience/opendataopensource</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/data-discovery/data-discovery</loc>
+    <loc>http://pre.render/lectures/data-discovery/data-discovery</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/data-properties/data-properties</loc>
+    <loc>http://pre.render/lectures/data-properties/data-properties</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/data-properties/exercises/data-properties</loc>
+    <loc>http://pre.render/lectures/data-properties/exercises/data-properties</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/data-access/data-access</loc>
+    <loc>http://pre.render/lectures/data-access/data-access</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/data-access/exercises/openeo/openeo-data-access-lazy-loading</loc>
+    <loc>http://pre.render/lectures/data-access/exercises/openeo/openeo-data-access-lazy-loading</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/data-access/exercises/openeo/openeo-data-access-reduce</loc>
+    <loc>http://pre.render/lectures/data-access/exercises/openeo/openeo-data-access-reduce</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/data-access/exercises/openeo/openeo-data-access-filter</loc>
+    <loc>http://pre.render/lectures/data-access/exercises/openeo/openeo-data-access-filter</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/data-access/exercises/openeo/openeo-data-access-resample</loc>
+    <loc>http://pre.render/lectures/data-access/exercises/openeo/openeo-data-access-resample</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/data-access/exercises/openeo/openeo-data-access-aggregate</loc>
+    <loc>http://pre.render/lectures/data-access/exercises/openeo/openeo-data-access-aggregate</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/data-access/exercises/openeo/openeo-data-access-apply</loc>
+    <loc>http://pre.render/lectures/data-access/exercises/openeo/openeo-data-access-apply</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/data-access/data-access-1</loc>
+    <loc>http://pre.render/lectures/data-access/data-access-1</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/data-access/exercises/pangeo/pangeo-data-access-lazy-loading</loc>
+    <loc>http://pre.render/lectures/data-access/exercises/pangeo/pangeo-data-access-lazy-loading</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/data-access/exercises/pangeo/pangeo-data-access-reduce</loc>
+    <loc>http://pre.render/lectures/data-access/exercises/pangeo/pangeo-data-access-reduce</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/data-access/exercises/pangeo/pangeo-data-access-filter</loc>
+    <loc>http://pre.render/lectures/data-access/exercises/pangeo/pangeo-data-access-filter</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/data-access/exercises/pangeo/pangeo-data-access-resample</loc>
+    <loc>http://pre.render/lectures/data-access/exercises/pangeo/pangeo-data-access-resample</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/data-access/exercises/pangeo/pangeo-data-access-aggregate</loc>
+    <loc>http://pre.render/lectures/data-access/exercises/pangeo/pangeo-data-access-aggregate</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/data-access/exercises/pangeo/pangeo-data-access-apply</loc>
+    <loc>http://pre.render/lectures/data-access/exercises/pangeo/pangeo-data-access-apply</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/formats-and-performance/formats-and-performance</loc>
+    <loc>http://pre.render/lectures/formats-and-performance/formats-and-performance</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/formats-and-performance/exercises/chunking</loc>
+    <loc>http://pre.render/lectures/formats-and-performance/exercises/chunking</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/formats-and-performance/exercises/dask</loc>
+    <loc>http://pre.render/lectures/formats-and-performance/exercises/dask</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/formats-and-performance/exercises/energy-consumption</loc>
+    <loc>http://pre.render/lectures/formats-and-performance/exercises/energy-consumption</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/data-processing/data-processing</loc>
+    <loc>http://pre.render/lectures/data-processing/data-processing</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/data-processing/exercises/data-processing-openeo</loc>
+    <loc>http://pre.render/lectures/data-processing/exercises/data-processing-openeo</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/data-processing/exercises/data-processing-pangeo</loc>
+    <loc>http://pre.render/lectures/data-processing/exercises/data-processing-pangeo</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/data-processing/exercises/alternatives/data-processing-stac</loc>
+    <loc>http://pre.render/lectures/data-processing/exercises/alternatives/data-processing-stac</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/data-processing/exercises/alternatives/data-processing-openeo-platform</loc>
+    <loc>http://pre.render/lectures/data-processing/exercises/alternatives/data-processing-openeo-platform</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/validation/validation</loc>
+    <loc>http://pre.render/lectures/validation/validation</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/validation/exercises/validation-openeo</loc>
+    <loc>http://pre.render/lectures/validation/exercises/validation-openeo</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/validation/exercises/validation-pangeo</loc>
+    <loc>http://pre.render/lectures/validation/exercises/validation-pangeo</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/data-sharing/data-sharing</loc>
+    <loc>http://pre.render/lectures/data-sharing/data-sharing</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/data-sharing/exercises/data-sharing-openeo</loc>
+    <loc>http://pre.render/lectures/data-sharing/exercises/data-sharing-openeo</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/lectures/data-sharing/exercises/data-sharing-pangeo</loc>
+    <loc>http://pre.render/lectures/data-sharing/exercises/data-sharing-pangeo</loc>
   </url>
 </urlset>
